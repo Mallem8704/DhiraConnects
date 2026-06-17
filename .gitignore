@@ -1,0 +1,28 @@
+# DHEERA Repository .gitignore
+# Prevents checking in private credentials and build artifacts
+
+# Node.js / Next.js
+dheera/node_modules/
+dheera/.next/
+dheera/out/
+dheera/build/
+
+# Local Environment Variables (Supabase / Gemini Keys)
+dheera/.env.local
+dheera/.env.development.local
+dheera/.env.test.local
+dheera/.env.production.local
+
+# Logs
+dheera/npm-debug.log*
+dheera/yarn-debug.log*
+dheera/yarn-error.log*
+
+# OS-specific files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
