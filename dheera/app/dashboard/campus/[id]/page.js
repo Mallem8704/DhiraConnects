@@ -5,6 +5,7 @@
 
 import { useState, useEffect, useRef, use } from 'react';
 import { useRouter } from 'next/navigation';
+import Link from 'next/link';
 import { 
   MessageSquare, Volume2, Link as LinkIcon, Send, Sparkles, 
   ArrowLeft, Lock, Award, CornerDownRight, X, Heart, ShieldAlert,
