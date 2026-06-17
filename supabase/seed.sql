@@ -99,13 +99,13 @@ VALUES
 INSERT INTO public.messages (id, channel_id, sender_id, content)
 VALUES
   (
-    'm101e4a2-11bc-40ef-8b29-3bdf9012a9e3',
+    'd101e4a2-11bc-40ef-8b29-3bdf9012a9e3',
     (SELECT id FROM public.channels WHERE community_id = 'c309f4a2-11bc-40ef-8b29-3bdf9012a9e3' AND name = 'discussions'),
     '8a7de4a2-11bc-40ef-8b29-3bdf9012a9e3', -- Ananya
     'Hey team! Does anyone have the notes for compiler design parsing algorithms?'
   ),
   (
-    'm102d391-00ab-3def-7a18-2ace8011a8d2',
+    'd102d391-00ab-3def-7a18-2ace8011a8d2',
     (SELECT id FROM public.channels WHERE community_id = 'c309f4a2-11bc-40ef-8b29-3bdf9012a9e3' AND name = 'discussions'),
     '6a5bc280-99fa-2cde-6b07-1abd7000a7c1', -- Kabir
     'Yes Ananya, I uploaded the full parsing table notes in the #resources channel last night. Check it out!'
@@ -115,18 +115,18 @@ VALUES
 INSERT INTO public.messages (id, channel_id, sender_id, content, parent_id)
 VALUES
   (
-    'm103c280-99fa-2cde-6b07-1abd7000a7c1',
+    'd103c280-99fa-2cde-6b07-1abd7000a7c1',
     (SELECT id FROM public.channels WHERE community_id = 'c309f4a2-11bc-40ef-8b29-3bdf9012a9e3' AND name = 'discussions'),
     '8a7de4a2-11bc-40ef-8b29-3bdf9012a9e3', -- Ananya
     'Found it, Kabir! The LL(1) parse table explanation is super clean. Thanks a ton.',
-    'm102d391-00ab-3def-7a18-2ace8011a8d2'
+    'd102d391-00ab-3def-7a18-2ace8011a8d2'
   );
 
 -- 6. SEED NOTES
 INSERT INTO public.notes (id, title, subject, file_url, uploader_id, community_id, tags)
 VALUES
   (
-    'n501f4a2-11bc-40ef-8b29-3bdf9012a9e3',
+    'b501f4a2-11bc-40ef-8b29-3bdf9012a9e3',
     'LL(1) & LR(1) Parser Tables',
     'Compiler Design (CS-402)',
     'https://your-supabase.supabase.co/storage/v1/object/public/notes-bucket/notes/compiler_parsers.pdf',
@@ -138,13 +138,13 @@ VALUES
 -- Seed rating
 INSERT INTO public.note_ratings (note_id, profile_id, rating)
 VALUES
-  ('n501f4a2-11bc-40ef-8b29-3bdf9012a9e3', '8a7de4a2-11bc-40ef-8b29-3bdf9012a9e3', 5);
+  ('b501f4a2-11bc-40ef-8b29-3bdf9012a9e3', '8a7de4a2-11bc-40ef-8b29-3bdf9012a9e3', 5);
 
 -- 7. SEED PROJECTS
 INSERT INTO public.projects (id, profile_id, title, tagline, description, github_url, demo_url, tech_stack)
 VALUES
   (
-    'p901f4a2-11bc-40ef-8b29-3bdf9012a9e3',
+    'f901f4a2-11bc-40ef-8b29-3bdf9012a9e3',
     '6a5bc280-99fa-2cde-6b07-1abd7000a7c1', -- Kabir
     'SolarGuard AI',
     'IoT-based solar panel monitoring dashboard',
